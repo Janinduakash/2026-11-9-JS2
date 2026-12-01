@@ -55,3 +55,15 @@
 // console.log(student[0].marks[2].subject);
 // console.log(student[0].marks[2].score);
 // console.log(student[0].marks[0].subject);
+
+
+//================DOM(Document Object Model)============================================
+
+// console.log(document);
+// document.write("<h1><i>Hello World</i></h1>")
+
+let title = document.getElementById("title");
+console.log(title);
+
+
+
