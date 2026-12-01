@@ -18,40 +18,40 @@
 
 //============================================================
 
-let student = [
-    {
-        name: "Samantha Williams",
-        age: 20,
-        grade: "A",
-        marks: [
-            { subject: "Math", score: 90 },
-            { subject: "Science", score: 85 },
-            { subject: "English", score: 95 }
-        ]
-    },
-    {
-        name: "Jane Smith",
-        age: 22,
-        grade: "B"
-    },
-    {
-        name: "Bob Johnson",
-        age: 21,
-        grade: "C"
-    },
-    {
-        name: "Alice Brown",
-        age: 23,
-        grade: "A"
-    }
+// let student = [
+//     {
+//         name: "Samantha Williams",
+//         age: 20,
+//         grade: "A",
+//         marks: [
+//             { subject: "Math", score: 90 },
+//             { subject: "Science", score: 85 },
+//             { subject: "English", score: 95 }
+//         ]
+//     },
+//     {
+//         name: "Jane Smith",
+//         age: 22,
+//         grade: "B"
+//     },
+//     {
+//         name: "Bob Johnson",
+//         age: 21,
+//         grade: "C"
+//     },
+//     {
+//         name: "Alice Brown",
+//         age: 23,
+//         grade: "A"
+//     }
 
-]
+// ]
 
-console.log(student);
-console.log(student[2]);
-console.log(student[0].marks[0].score);
-console.log(student[0].marks[1].subject);
-console.log(student[0].marks[1].score);
-console.log(student[0].marks[2].subject);
-console.log(student[0].marks[2].score);
-console.log(student[0].marks[0].subject);
+// console.log(student);
+// console.log(student[2]);
+// console.log(student[0].marks[0].score);
+// console.log(student[0].marks[1].subject);
+// console.log(student[0].marks[1].score);
+// console.log(student[0].marks[2].subject);
+// console.log(student[0].marks[2].score);
+// console.log(student[0].marks[0].subject);
